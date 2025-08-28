@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Tim's Portfolio"
+  description: "Projects, analytics, and leadership work by an MBA candidate at UCW."
+  navbar:
+    left:
+      - text: "Home"
+        file: index.qmd
+      - text: "Resume"
+        file: resume.qmd
+      - text: "Projects"
+        file: projects.qmd
+      - text: "Skills"
+        file: skills.qmd
+      - text: "Contact"
+        file: contact.qmd
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/<https://www.linkedin.com/in/tim-patras/>/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/<https://github.com/timpatras>
+        aria-label: GitHub
+  page-footer:
+    left: "© {< 2025 >} Tim Patras — University Canada West"
+    right:
+      - text: "References"
+        href: references.qmd
+      - text: "Leadership"
+        href: leadership.qmd
+
+format:
+  html:
+    theme: flatly
+    css: assets/styles.css
+    toc: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    code-copy: true
+    anchor-sections: true
+    grid:
+      body-width: 1100px
+      margin-width: 260px
+      gutter-width: 1.25rem
+
+execute:
+  freeze: auto

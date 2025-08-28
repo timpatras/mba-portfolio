@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "skills.html",
+    "href": "skills.html",
+    "title": "Skills & Certifications",
+    "section": "",
+    "text": "Analytics: EDA, basic ML (KNN, DT, MLR), KPI trees\nCloud: AWS (IAM, VPC, S3 basics), cost awareness\nPM: Scope, WBS/RBS, risk/KPIs, stakeholder updates\nPeople: Shift leadership, customer recovery, cross-team coordination"
+  },
+  {
+    "objectID": "skills.html#core-skills",
+    "href": "skills.html#core-skills",
+    "title": "Skills & Certifications",
+    "section": "",
+    "text": "Analytics: EDA, basic ML (KNN, DT, MLR), KPI trees\nCloud: AWS (IAM, VPC, S3 basics), cost awareness\nPM: Scope, WBS/RBS, risk/KPIs, stakeholder updates\nPeople: Shift leadership, customer recovery, cross-team coordination"
+  },
+  {
+    "objectID": "skills.html#tools",
+    "href": "skills.html#tools",
+    "title": "Skills & Certifications",
+    "section": "Tools",
+    "text": "Tools\nPython • pandas • scikit-learn • Quarto • Git/GitHub • Excel"
+  },
+  {
+    "objectID": "skills.html#certifications",
+    "href": "skills.html#certifications",
+    "title": "Skills & Certifications",
+    "section": "Certifications",
+    "text": "Certifications\n\nAWS Academy Cloud Foundations (in progress/completed — month year)\nIndigo TriMetrix DNA Assessment (summary on request)"
+  },
+  {
+    "objectID": "reflection.html",
+    "href": "reflection.html",
+    "title": "Reflection on Expanding to a Multi-Page Portfolio",
+    "section": "",
+    "text": "Reflection on Expanding to a Multi-Page Portfolio\nMoving from a single page to a multi-page site made my content clearer and easier to navigate. I began by asking an LLM to brainstorm a site map and draft section outlines…"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects & Case Studies",
+    "section": "",
+    "text": "Goal: Create a secure AWS environment for a student data analytics platform\nApproach: DT/KNN/MLR baselines; cross-validation\nTools: Python, scikit-learn, Quarto\nOutcome: 80% accuracy; interpretable drivers (lead time, ADR, seasonality)\n\n\n\nApproach: Designed custom VPC with subnets, applied IAM least-privilege roles, and tested access controls\nOutcome: Functional cloud lab with clear documentation; reusable template for future coursework"
+  },
+  {
+    "objectID": "projects.html#featured-projects",
+    "href": "projects.html#featured-projects",
+    "title": "Projects & Case Studies",
+    "section": "",
+    "text": "Goal: Create a secure AWS environment for a student data analytics platform\nApproach: DT/KNN/MLR baselines; cross-validation\nTools: Python, scikit-learn, Quarto\nOutcome: 80% accuracy; interpretable drivers (lead time, ADR, seasonality)\n\n\n\nApproach: Designed custom VPC with subnets, applied IAM least-privilege roles, and tested access controls\nOutcome: Functional cloud lab with clear documentation; reusable template for future coursework"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Tim Patras | MBA Portfolio",
+    "section": "",
+    "text": "👋 About Me\nI’m Tim Patras, an MBA student at University Canada West, passionate about business strategy, analytics, and technology. I have prior experience in business development, client service, and project management. I aim to use data-driven thinking to solve real-world business challenges and drive sustainable growth.\n\n\n🎓 Education\n\nMBA – University Canada West, Vancouver, BC (2024–2026)\n\nBBA – Delhi University, India (2016–2019)\n\n\n\n💼 Professional Experience\nBusiness Development Executive – Techglobe IT Solutions\n2019 – 2020\n- Managed B2B outreach and lead generation\n- Delivered presentations and closed long-term client deals\nClient Servicing Executive – Virtual Employee Pvt Ltd\n2021 – 2023\n- Maintained client satisfaction and managed communication\n- Drafted professional correspondences and scheduled meetings via Zoom, Google Meet, MS Teams, and Skype\n- Created reports, presentations, and charts using Excel, PowerPoint, Word, and Outlook\n\n\n🧠 Key Skills\n\nBusiness Analytics (Excel, Tableau, SQL)\n\nStrategic Marketing & Planning\n\nTeam Collaboration & Client Communication\n\nCRM Tools (Zoho, HubSpot)\n\n\n\n📬 Contact\n\n📧 Email: patras.tim6@gmail.com\n\n🔗 LinkedIn: https://www.linkedin.com/in/tim-patras/"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Prefer LinkedIn for quick replies:\n\nLinkedIn: https://www.linkedin.com/in/&lt;https://www.linkedin.com/in/tim-patras/\nGitHub: https://github.com/&lt;https://github.com/timpatras\n\nEmail: tim.patras.mba + @ + gmail.com\nI’m open to roles in strategy/analytics and assistant manager tracks."
+  },
+  {
+    "objectID": "leadership.html",
+    "href": "leadership.html",
+    "title": "Leadership & Service",
+    "section": "",
+    "text": "Led marketing group project: set agenda, tracked risks, managed time-boxes.\nEvent shift lead @ Cineplex: delegated tasks, resolved escalations.\nUNICEF fundraising team lead (prior): coached peers, hit weekly targets."
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References (APA 7th)",
+    "section": "",
+    "text": "Author, A. A. (Year). Title of article. Journal/Source, volume(issue), pages. URL\nDeloitte. (2024). Title of report. URL"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume / CV",
+    "section": "",
+    "text": "Education\nMBA, University Canada West — Vancouver, BC (2024–2026)\n\n\nExperience\nBrand Ambassador (Part-time) — Jack n Jones, Vancouver\n- Open/close, cash controls, staff coordination, guest recovery.\nSales Associate III — Coach\n- Greet the customers, selling the products, generating revenue, inventory checks.\n\n\nKey Achievements\n\nLed cross-functional class project; delivered exec-ready case brief.\nBuilt Quarto portfolio and hosted on GitHub Pages.\n\n\n\nSkills Snapshot\n\nAnalytics: Python (pandas, scikit-learn), Excel, Quarto\nCloud: AWS (IAM, VPC, S3 basics)\nPM/Process: WBS/RBS, KPIs, risk logs\nSoft: stakeholder comms, concise writing, service leadership"
+  }
+]

@@ -1,0 +1,3 @@
+# Reflection on Expanding to a Multi-Page Portfolio
+
+Moving from a single page to a multi-page site made my content clearer and easier to navigate. I began by asking an LLM to brainstorm a site map and draft section outlines...

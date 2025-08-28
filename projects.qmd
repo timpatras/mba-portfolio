@@ -1,0 +1,16 @@
+---
+title: "Projects & Case Studies"
+---
+
+## Featured Projects
+
+### Wallgreens sales — Predictive Analytics
+**Goal:** Create a secure AWS environment for a student data analytics platform  
+**Approach:** DT/KNN/MLR baselines; cross-validation  
+**Tools:** Python, scikit-learn, Quarto  
+**Outcome:** 80% accuracy; interpretable drivers (lead time, ADR, seasonality)  
+
+
+### AWS IAM & VPC Lab — Secure Foundations:Organize raw/curated buckets with basic governance  
+**Approach:** Designed custom VPC with subnets, applied IAM least-privilege roles, and tested access controls  
+**Outcome:** Functional cloud lab with clear documentation; reusable template for future coursework
