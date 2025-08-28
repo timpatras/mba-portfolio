@@ -1,0 +1,23 @@
+---
+title: "Resume / CV"
+---
+
+# Education
+**MBA**, University Canada West — Vancouver, BC (2024–2026)
+
+# Experience
+**Brand Ambassador (Part-time)** — Jack n Jones, Vancouver  
+- Open/close, cash controls, staff coordination, guest recovery.
+
+**Sales Associate III** — Coach  
+- Greet the customers, selling the products, generating revenue, inventory checks.
+
+# Key Achievements
+- Led cross-functional class project; delivered exec-ready case brief.
+- Built Quarto portfolio and hosted on GitHub Pages.
+
+# Skills Snapshot
+- *Analytics:* Python (pandas, scikit-learn), Excel, Quarto
+- *Cloud:* AWS (IAM, VPC, S3 basics)
+- *PM/Process:* WBS/RBS, KPIs, risk logs
+- *Soft:* stakeholder comms, concise writing, service leadership

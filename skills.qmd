@@ -1,0 +1,16 @@
+---
+title: "Skills & Certifications"
+---
+
+## Core Skills
+- **Analytics:** EDA, basic ML (KNN, DT, MLR), KPI trees
+- **Cloud:** AWS (IAM, VPC, S3 basics), cost awareness
+- **PM:** Scope, WBS/RBS, risk/KPIs, stakeholder updates
+- **People:** Shift leadership, customer recovery, cross-team coordination
+
+## Tools
+`Python • pandas • scikit-learn • Quarto • Git/GitHub • Excel`
+
+## Certifications
+- AWS Academy Cloud Foundations *(in progress/completed — month year)*
+- Indigo TriMetrix DNA Assessment *(summary on request)*

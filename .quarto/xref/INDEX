@@ -1,0 +1,29 @@
+{
+  "about.qmd": {
+    "about.html": "751cfdbf"
+  },
+  "contact.qmd": {
+    "contact.html": "07e2bb71"
+  },
+  "index.qmd": {
+    "index.html": "c88629f1"
+  },
+  "leadership.qmd": {
+    "leadership.html": "35e4e94f"
+  },
+  "projects.qmd": {
+    "projects.html": "9d41f053"
+  },
+  "references.qmd": {
+    "references.html": "d884dbe4"
+  },
+  "reflection.md": {
+    "reflection.html": "506a1f36"
+  },
+  "resume.qmd": {
+    "resume.html": "486f4b36"
+  },
+  "skills.qmd": {
+    "skills.html": "8e4df7b3"
+  }
+}

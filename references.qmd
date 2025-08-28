@@ -1,0 +1,6 @@
+---
+title: "References (APA 7th)"
+---
+
+- Author, A. A. (Year). *Title of article*. Journal/Source, volume(issue), pages. URL
+- Deloitte. (2024). *Title of report*. URL
